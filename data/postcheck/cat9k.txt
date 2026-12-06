@@ -1,0 +1,75 @@
+Device: cat9k
+
+Show IP Interface Brief:
+Loopback0              1.1.1.1         YES NVRAM  up                    up      
+Loopback1              10.78.78.38     YES NVRAM  up                    up      
+Loopback2              10.100.1.11     YES other  up                    up      
+Loopback10             10.10.10.1      YES manual up                    up      
+Loopback11             10.11.11.1      YES manual up                    up      
+Loopback19             10.19.0.1       YES manual up                    up      
+Loopback50             10.50.50.1      YES manual up                    up      
+Loopback99             192.168.99.100  YES NVRAM  up                    up      
+Loopback100            192.168.99.99   YES NVRAM  up                    up      
+Loopback101            10.101.101.1    YES manual up                    up      
+Loopback110            10.255.110.1    YES NVRAM  up                    up      
+Loopback111            10.255.111.1    YES NVRAM  up                    up      
+Loopback202            10.255.202.1    YES NVRAM  up                    up      
+Loopback2611           10.26.11.1      YES NVRAM  up                    up      
+Loopback2744           192.0.2.10      YES manual up                    up      
+Loopback2745           192.0.2.11      YES manual up                    up      
+Loopback2746           198.51.100.101  YES manual up                    up      
+Loopback8181           10.81.81.1      YES other  up                    up
+
+Show Running Configuration:
+interface Loopback0
+ ip address 1.1.1.1 255.255.255.255
+interface Loopback1
+ description My 1st loopback
+ ip address 10.78.78.38 255.255.255.0
+interface Loopback2
+ description My first RESTCONF loopback
+ ip address 10.100.1.11 255.255.255.0
+interface Loopback10
+ description Configured by Ansible
+ ip address 10.10.10.1 255.255.255.255
+interface Loopback11
+ description Configured by Ansible
+ ip address 10.11.11.1 255.255.255.255
+interface Loopback19
+ description Managed by Ansible lab02, student 19
+ ip address 10.19.0.1 255.255.255.0
+interface Loopback50
+ description Automated_by_Hardy_Python_Script
+ ip address 10.50.50.1 255.255.255.0
+interface Loopback99
+ description NetOps_TimeMachine_Test_1
+ ip address 192.168.99.100 255.255.255.255
+interface Loopback100
+ ip address 192.168.99.99 255.255.255.255
+interface Loopback101
+ description Configured by Ansible
+ ip address 10.101.101.1 255.255.255.255
+interface Loopback110
+ description Shared Management Loopback 1
+ ip address 10.255.110.1 255.255.255.255
+interface Loopback111
+ description Shared Management Loopback 2
+ ip address 10.255.111.1 255.255.255.255
+interface Loopback202
+ description Cat9k Specific Loopback
+ ip address 10.255.202.1 255.255.255.255
+interface Loopback2611
+ description My first RESTCONF loopback
+ ip address 10.26.11.1 255.255.255.0
+interface Loopback2744
+ description Shared Loopback 2744
+ ip address 192.0.2.10 255.255.255.255
+interface Loopback2745
+ description Shared Loopback 2745
+ ip address 192.0.2.11 255.255.255.255
+interface Loopback2746
+ description Cat9k Specific Loopback
+ ip address 198.51.100.101 255.255.255.255
+interface Loopback8181
+ description David RESTCONF lab - delete me
+ ip address 10.81.81.1 255.255.255.255

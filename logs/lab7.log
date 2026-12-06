@@ -1,0 +1,45 @@
+LAB7_START
+[STEP 2] Dev Container Started
+ansible [core 2.19.15]
+  config file = None
+  configured module search path = ['/home/vscode/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /home/vscode/.local/lib/python3.11/site-packages/ansible
+  ansible collection location = /home/vscode/.ansible/collections:/usr/share/ansible/collections
+  executable location = /home/vscode/.local/bin/ansible
+  python version = 3.11.16 (main, Aug 25 2026, 03:43:29) [GCC 14.2.0] (/usr/local/bin/python3.11)
+  jinja version = 3.1.6
+  pyyaml version = 6.0.4 (with libyaml v0.2.6)
+GALAXY_OK: cisco.ios
+GALAXY_OK: ansible.netcommon
+PROJECT_SCAFFOLD_OK
+CAT9K_DNS_OK
+CAT9K_SSH_OK
+CAT9K_PRIVILEGE: 15
+CAT8K_DNS_OK
+CAT8K_SSH_FAIL: Connection refused on port 22
+CAT8K_PORT_443: REACHABLE
+CAT8K_PORT_830: REACHABLE
+INVENTORY_OK
+VARS_OK
+TEMPLATES_OK
+RENDER_OK:cat8k
+RENDER_OK:cat9k
+CAT8K_SSH_RETEST_FAIL: Connection refused on port 22
+CAT9K_ANSIBLE_OK
+DRYRUN_OK:cat9k
+CAT8K_SSH_RETRY_FAIL: Connection refused on port 22
+CAT8K_SSH_RETRY_FAIL: Connection refused on port 22
+CAT8K_DRYRUN_BLOCKED: SSH unavailable after multiple attempts
+STEP8_PARTIAL: Cat9k passed; Cat8k blocked
+DRYRUN_UPDATED_OK:cat9k
+CAT9K_LOOPBACK_CONFLICTS_RESOLVED
+DEPLOY_OK:cat9k
+POSTCHECK_OK:cat9k
+STEP9_PARTIAL: Cat9k deployed and verified; Cat8k blocked
+IDEMPOTENT_OK:cat9k
+STEP10_PARTIAL: Cat9k idempotency verified; Cat8k blocked
+CAT8K_DRYRUN_BLOCKED: SSH connection refused on port 22
+CAT8K_DEPLOY_BLOCKED: SSH unavailable
+CAT8K_POSTCHECK_BLOCKED: SSH unavailable
+CAT8K_IDEMPOTENCY_BLOCKED: SSH unavailable
+LAB7_END

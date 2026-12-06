@@ -1,0 +1,52 @@
+/home/vscode/.local/lib/python3.11/site-packages/ansible/_internal/_ssh/_ssh_agent.py:18: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dsa import (
+Using /workspaces/Lab-7-Infrastructure-as-Code-with-Ansible/ansible.cfg as config file
+
+PLAY [Deploy Cisco IOS-XE configurations] **************************************
+
+TASK [Apply rendered configuration] ********************************************
+[WARNING]: ansible-pylibssh not installed, falling back to paramiko
+[WARNING]: To ensure idempotency and correct diff the input configuration lines should be similar to how they appear if present in the running configuration on device including the indentation
+[WARNING]: Deprecation warnings can be disabled by setting `deprecation_warnings=False` in ansible.cfg.
+[DEPRECATION WARNING]: The paramiko connection plugin is deprecated. This feature will be removed from ansible-core version 2.21.
+[DEPRECATION WARNING]: Direct access to the `environment` attribute is deprecated. This feature will be removed from ansible-core version 2.23. Consider using `copy_with_new_env` or passing `overrides` to `template`.
+[DEPRECATION WARNING]: Passing `warnings` to `exit_json` or `fail_json` is deprecated. This feature will be removed from ansible-core version 2.23. Use `AnsibleModule.warn` instead.
+changed: [cat9k] => 
+    banners: {}
+    changed: true
+    commands:
+    - hostname Cat9k-Lab7
+    - ip domain name lab7.example
+    - 'banner motd #Authorized Access Only - Lab 7#'
+    - interface Loopback2744
+    - description Shared Loopback 2744
+    - ip address 192.0.2.10 255.255.255.255
+    - no shutdown
+    - interface Loopback2745
+    - description Shared Loopback 2745
+    - ip address 192.0.2.11 255.255.255.255
+    - no shutdown
+    - interface Loopback2746
+    - description Cat9k Specific Loopback
+    - ip address 198.51.100.101 255.255.255.255
+    - no shutdown
+    updates:
+    - hostname Cat9k-Lab7
+    - ip domain name lab7.example
+    - 'banner motd #Authorized Access Only - Lab 7#'
+    - interface Loopback2744
+    - description Shared Loopback 2744
+    - ip address 192.0.2.10 255.255.255.255
+    - no shutdown
+    - interface Loopback2745
+    - description Shared Loopback 2745
+    - ip address 192.0.2.11 255.255.255.255
+    - no shutdown
+    - interface Loopback2746
+    - description Cat9k Specific Loopback
+    - ip address 198.51.100.101 255.255.255.255
+    - no shutdown
+
+PLAY RECAP *********************************************************************
+cat9k                      : ok=1    changed=1    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+

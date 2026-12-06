@@ -1,0 +1,31 @@
+---
+- name: Render Cisco IOS-XE configurations
+  hosts: iosxe
+  gather_facts: false
+
+
+  vars_files:
+    - ../group_vars/all.yml
+    - "../host_vars/{{ inventory_hostname }}.yml"
+
+  tasks:
+    - name: Render base configuration
+      ansible.builtin.template:
+        src: ../templates/base.j2
+        dest: "/tmp/{{ inventory_hostname }}_base.cfg"
+      delegate_to: localhost
+
+    - name: Render loopback configuration
+      ansible.builtin.template:
+        src: ../templates/loopbacks.j2
+        dest: "/tmp/{{ inventory_hostname }}_loopbacks.cfg"
+      delegate_to: localhost
+
+
+    - name: Combine configuration files
+      ansible.builtin.copy:
+        content:| 
+          {{ lookup('file', '/tmp/' + inventory_hostname + '_base.cfg') }}
+          {{ lookup('file', '/tmp/' + inventory_hostname + '_loopbacks.cfg') }}
+        dest: "{{ playbook_dir }}/../data/rendered/{{ inventory_hostname }}.cfg"
+      delegate_to: localhost

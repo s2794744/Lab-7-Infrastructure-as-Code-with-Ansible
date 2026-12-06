@@ -1,0 +1,22 @@
+/home/vscode/.local/lib/python3.11/site-packages/ansible/_internal/_ssh/_ssh_agent.py:18: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dsa import (
+Using /workspaces/Lab-7-Infrastructure-as-Code-with-Ansible/ansible.cfg as config file
+
+PLAY [Deploy Cisco IOS-XE configurations] **************************************
+
+TASK [Apply rendered configuration] ********************************************
+[WARNING]: ansible-pylibssh not installed, falling back to paramiko
+[WARNING]: Deprecation warnings can be disabled by setting `deprecation_warnings=False` in ansible.cfg.
+[DEPRECATION WARNING]: The paramiko connection plugin is deprecated. This feature will be removed from ansible-core version 2.21.
+[DEPRECATION WARNING]: Passing `warnings` to `exit_json` or `fail_json` is deprecated. This feature will be removed from ansible-core version 2.23. Use `AnsibleModule.warn` instead.
+ok: [cat9k] => 
+    changed: false
+
+TASK [Configure MOTD banner] ***************************************************
+ok: [cat9k] => 
+    changed: false
+    commands: []
+
+PLAY RECAP *********************************************************************
+cat9k                      : ok=2    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+

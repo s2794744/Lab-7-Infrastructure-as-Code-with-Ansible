@@ -1,0 +1,8 @@
+---
+hostname: Cat9k-Lab7
+
+loopbacks_host:
+  - name: Loopback2746
+    description: Cat9k Specific Loopback
+    ip_address: 198.51.100.101
+    subnet_mask: 255.255.255.255

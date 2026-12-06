@@ -1,0 +1,14 @@
+---
+domain_name: lab7.example
+logging_server: 192.0.2.50
+
+loopbacks_shared:
+  - name: Loopback2744
+    description: Shared Loopback 2744
+    ip_address: 192.0.2.10
+    subnet_mask: 255.255.255.255
+
+  - name: Loopback2745
+    description: Shared Loopback 2745
+    ip_address: 192.0.2.11
+    subnet_mask: 255.255.255.255

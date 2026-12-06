@@ -1,0 +1,8 @@
+---
+hostname: Cat8k-Lab7
+
+loopbacks_host:
+  - name: Loopback100
+    description: Cat8k Specific Loopback
+    ip_address: 198.51.100.100
+    subnet_mask: 255.255.255.255

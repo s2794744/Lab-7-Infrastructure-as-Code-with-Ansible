@@ -1,0 +1,16 @@
+---
+- name: Deploy Cisco IOS-XE configurations
+  hosts: iosxe
+  gather_facts: false
+
+  tasks:
+    - name: Apply rendered configuration
+      cisco.ios.ios_config:
+        lines: "{{ lookup('file', playbook_dir + '/../data/rendered/' + inventory_hostname + '.cfg').splitlines() | reject('match', '^banner motd ') | list }}"
+        save_when: never
+
+    - name: Configure MOTD banner
+      cisco.ios.ios_banner:
+        banner: motd
+        text: Authorized Access Only - Lab 7
+        state: present
