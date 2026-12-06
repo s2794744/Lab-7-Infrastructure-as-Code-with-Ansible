@@ -24,7 +24,7 @@
 
     - name: Combine configuration files
       ansible.builtin.copy:
-        content: | 
+        content: |
           {{ lookup('file', '/tmp/' + inventory_hostname + '_base.cfg') }}
           {{ lookup('file', '/tmp/' + inventory_hostname + '_loopbacks.cfg') }}
         dest: "{{ playbook_dir }}/../data/rendered/{{ inventory_hostname }}.cfg"
